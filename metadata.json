@@ -1,0 +1,7 @@
+{
+  "name": "CommuniSafe - Community Safety & Engagement",
+  "description": "A comprehensive community safety platform for reporting local issues, viewing live neighborhood alerts, and engaging with neighbors via a localized forum and interactive map.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
